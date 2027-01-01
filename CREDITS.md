@@ -4,7 +4,7 @@
 
 ## Rights and source quality
 
-The [MIT license](LICENSE) covers original project material, including both Effects performances, the three Cammed V8 tracks, five original Vital audio performances, code, documentation, arrangement and any protectable editorial contributions. All 28 third-party recordings retain their creators' [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/) dedication. Commercial reuse and redistribution are allowed. Preserve the MIT notice with copies or substantial portions of the project. Creator credits document provenance. No endorsement is implied.
+The [MIT license](LICENSE) covers original project material, including both Effects performances, the three Cammed V8 tracks, five original Vital audio performances, code, documentation, arrangement and any protectable editorial contributions. All 43 third-party recordings retain their creators' [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/) dedication. Commercial reuse and redistribution are allowed. Preserve the MIT notice with copies or substantial portions of the project. Creator credits document provenance. No endorsement is implied.
 
 ## Effects • original Vital performances
 
@@ -20,11 +20,11 @@ The owner confirmed the original recording is cleared for MIT distribution. Thes
 
 Start with [Heavenly Glide – BMW Rise](audio/vital/bmw-rise.mp3). The preferred version uses a single held note with Macro 1 raising pitch on all three oscillators. Inspired Base keeps the original chord glide. Both names describe the user’s designs. Neither is an official BMW sound or a vehicle recording.
 
-The five user-created patches were played through the installed Vital instrument at 48 kHz. Notes and performance curves were chosen for these renders. The [catalog](catalog.json) includes source hashes, MIDI notes, velocity, release times and automation. The raw patches remain in the separate local Vital Sources archive. The collection totals 45 tracks, or 40 selections counting BMW Base and the four overlapping field edits as alternates.
+The five user-created patches were played through the installed Vital instrument at 48 kHz. Notes and performance curves were chosen for these renders. The [catalog](catalog.json) includes source hashes, MIDI notes, velocity, release times and automation. The raw patches remain in the separate local Vital Sources archive. The collection totals 60 tracks, or 55 selections counting BMW Base and the four overlapping field edits as alternates.
 
 ## Recording sources and counting
 
-The 35 third-party tracks comprise 31 distinct selections plus four overlapping edits (Peugeot triple rev, garage idle and the two Mini excerpts). The four Ranger cuts use different time ranges. Count each selection once across formats. These come from 28 third-party recordings.
+The 50 third-party tracks comprise 46 distinct selections plus four overlapping edits (Peugeot triple rev, garage idle and the two Mini excerpts). The four Ranger cuts use different time ranges. Count each selection once across formats. These come from 43 third-party recordings.
 
 The source pages listed CC0. BigSoundBank supplied WAVs were edited at their native sample rates. The catalog preserves creator, source filename, original bit depth, SHA-256 and page link. Gain and short edge fades mean the exports differ from the originals, which are not included here. The [third tire squeal](https://bigsoundbank.com/screeching-tires-3-s2370.html) by Dorian CLAIR (CC0) matches the end of take 4 at 4.453 seconds with 0.997 waveform correlation. It is omitted. The damaged muffler is an exhaust effect only.
 
@@ -310,7 +310,100 @@ Low-note performance. A rounded, pulsing sweep with a fading stereo tail.
 
 [UFO Flyover.wav](LICENSE) by Project contributors · Original Vital performance · MIT. WAV preserved byte for byte. FLAC retains the original samples. MP3 gain reduced by 3 dB for headroom before libmp3lame -q:a 0 encoding.
 
+## Version 1.1 · 15 additional recordings
+
+Each selection comes from a different CC0 Freesound item. The GT500 and F-350 each feature two different events, recorded stationary and in motion. The Supra comes from editboy23’s independent dyno recording. Vehicle descriptions follow uploader identification. V8 labels for the Mustang and Corvette describe their model families. Specific modifications are unverified.
+
+### 46 · [1974 Corvette • V8 blips](audio/revs/corvette-74.mp3) · 8.81 s
+
+A short crank, deep idle and closely spaced bursts. Recorded by Mark J and Chad C with a Zoom H2n. Trimmed before the background voice.
+
+[Starting and revving a 74 Corvette.mp3](https://freesound.org/people/DigPro120/sounds/432638/) by DigPro120 · CC0 1.0 · 0.64–9.45 s from Freesound HQ MP3 preview. Source sample peak -0.184 dBFS. Linked gain -8.911 dB and 40 ms linear edge fades. MP3 encoded with libmp3lame -q:a 0.
+
+### 47 · [2004 Mustang SVT Cobra • garage start](audio/start-stop/cobra-04.mp3) · 14.72 s
+
+Starter whir and ignition settle into a resonant V8 rumble. Recorded in a garage with a Røde microphone.
+
+[2004 Mustang Cobra SVT Staring](https://freesound.org/people/mainswor/sounds/186556/) by mainswor · CC0 1.0 · 2.78–17.5 s from Freesound HQ MP3 preview. Source sample peak -0.816 dBFS. Linked gain -8.257 dB and 40 ms linear edge fades. MP3 encoded with libmp3lame -q:a 0.
+
+### 48 · [Mustang GT500 • V8 ignition and rev](audio/start-stop/gt500-start.mp3) · 9.33 s
+
+A quick catch followed by a forceful double rise and burbling release. Strong low end. Recorded with a Sennheiser MKH60.
+
+[mustang 7.wav](https://freesound.org/people/VacekH/sounds/205510/) by VacekH · CC0 1.0 · Full duration from Freesound HQ MP3 preview. Source sample peak -2.729 dBFS. Linked gain -9.262 dB and 40 ms linear edge fades. MP3 encoded with libmp3lame -q:a 0.
+
+### 49 · [Mustang GT500 • V8 pass](audio/driving/gt500-pass.mp3) · 15.85 s
+
+A separate roadside take. The engine swells as the car approaches, drops in pitch and recedes. Some distant road noise.
+
+[mustang 1.wav](https://freesound.org/people/VacekH/sounds/205504/) by VacekH · CC0 1.0 · 13.6–29.45 s from Freesound HQ MP3 preview. Source sample peak -0.263 dBFS. Linked gain -2.737 dB and 40 ms linear edge fades. MP3 encoded with libmp3lame -q:a 0.
+
+### 50 · [BMW M6 • blips and launch](audio/driving/m6-launch.mp3) · 7.01 s
+
+Rear perspective. Two short jabs lead into a hard acceleration. Light surface noises in the background. MKH 416 and MixPre-6.
+
+[Car, BMW M6, Start, Idle, Accelerate](https://freesound.org/people/Kinoton/sounds/478597/) by Kinoton · CC0 1.0 · 13.82–20.83 s from Freesound HQ MP3 preview. Source sample peak -0.994 dBFS. Linked gain -5.56 dB and 40 ms linear edge fades. MP3 encoded with libmp3lame -q:a 0.
+
+### 51 · [Ford F-350 • turbo diesel rev](audio/revs/f350-spool.mp3) · 4.57 s
+
+One hard throttle hit followed by a turbine whistle. Selected between spoken directions. Aftermarket turbo, e835 microphone.
+
+[Diesel Start-Idle-Revs MZ000004.wav](https://freesound.org/people/DAVESTALKER/sounds/443319/) by DAVESTALKER · CC0 1.0 · 10.37–14.94 s from Freesound HQ MP3 preview. Source sample peak -0.183 dBFS. Linked gain -4.61 dB and 40 ms linear edge fades. MP3 encoded with libmp3lame -q:a 0.
+
+### 52 · [Ford F-350 • turbo pass](audio/driving/f350-pass.mp3) · 6.18 s
+
+A separate drive-by with a deep approach and a sharp turbine whistle as the truck passes. Trimmed before handling noise.
+
+[Diesel Drive by #1 MZ000004.wav](https://freesound.org/people/DAVESTALKER/sounds/443322/) by DAVESTALKER · CC0 1.0 · 0–6.18 s from Freesound HQ MP3 preview. Source sample peak -0.545 dBFS. Linked gain -5.974 dB and 40 ms linear edge fades. MP3 encoded with libmp3lame -q:a 0.
+
+### 53 · [Turbo flutter • roadside](audio/exhaust/turbo-release.mp3) · 5.27 s
+
+Brief flutter and air release followed by road wash. Vehicle unspecified. The car is already passing when the take begins.
+
+[Turbo Spooling and Blow Off.WAV](https://freesound.org/people/EwanPenman11/sounds/659544/) by EwanPenman11 · CC0 1.0 · Full duration from Freesound HQ MP3 preview. Source sample peak -23.283 dBFS. Linked gain 20.283 dB and 40 ms linear edge fades. MP3 encoded with libmp3lame -q:a 0.
+
+### 54 · [Toyota Supra • turbo dyno pulls](audio/revs/supra-dyno.mp3) · 8.79 s
+
+Three rising sweeps with short releases on a chassis dynamometer. Early pulls only. The louder distorted run is excluded. Independent Freesound recording.
+
+[Import car revs on Chassis Dyno with Turbo.wav](https://freesound.org/people/editboy23/sounds/496171/) by editboy23 · CC0 1.0 · 2.67–11.46 s from Freesound HQ MP3 preview. Source sample peak -1.682 dBFS. Linked gain -4.592 dB and 40 ms linear edge fades. MP3 encoded with libmp3lame -q:a 0.
+
+### 55 · [Honda K20A • four-cylinder blips](audio/exhaust/honda-k20a.mp3) · 12.97 s
+
+Quick, uneven racing throttle bursts from more than one engine. Stereo exhaust perspective with faint track ambience.
+
+[racing honda.aif](https://freesound.org/people/Heigh-hoo/sounds/33192/) by Heigh-hoo · CC0 1.0 · 4.8–17.77 s from Freesound HQ MP3 preview. Source sample peak -6.788 dBFS. Linked gain 3.851 dB and 40 ms linear edge fades. MP3 encoded with libmp3lame -q:a 0.
+
+### 56 · [2001 Honda Civic • rapid revs](audio/revs/civic-01.mp3) · 6.80 s
+
+A short series of bright revs with a rasp on release. The take opens mid-rev and ends on a smaller blip.
+
+[Old 2001 Honda Civic Engine](https://freesound.org/people/Joaofmms/sounds/424738/) by Joaofmms · CC0 1.0 · Full duration from Freesound HQ MP3 preview. Source sample peak -1.932 dBFS. Linked gain -1.068 dB and 40 ms linear edge fades. MP3 encoded with libmp3lame -q:a 0.
+
+### 57 · [Opel Astra 1.6 • unsuccessful crank](audio/failed-start/astra-crank.mp3) · 5.26 s
+
+One complete starter attempt from the engine side. The motor turns over repeatedly and falls quiet. Recorded with an ME66.
+
+[Car Engine, False Start 4x](https://freesound.org/people/Kinoton/sounds/478593/) by Kinoton · CC0 1.0 · 14.26–19.52 s from Freesound HQ MP3 preview. Source sample peak -0.446 dBFS. Linked gain -1.292 dB and 40 ms linear edge fades. MP3 encoded with libmp3lame -q:a 0.
+
+### 58 · [Fiat 600 • rear idle](audio/idle/fiat-600.mp3) · 20.50 s
+
+A steady mechanical tick over a low exhaust pulse. Rear microphone perspective, recorded with an MKH 416. No loop points.
+
+[Fiat 600 MOTOR BACK](https://freesound.org/people/Oscar_Patrick/sounds/812474/) by Oscar_Patrick · CC0 1.0 · 16.75–37.25 s from Freesound HQ MP3 preview. Source sample peak -10.395 dBFS. Linked gain 6.061 dB and 40 ms linear edge fades. MP3 encoded with libmp3lame -q:a 0.
+
+### 59 · [Renault Duster • three exhaust sweeps](audio/revs/duster-three.mp3) · 28.60 s
+
+Three distinct climbs separated by short rests. Low outdoor rumble between throttle inputs. Full take.
+
+[00_Renault_duster_Exaust_3times_outdoor.wav](https://freesound.org/people/semenov_nick/sounds/380719/) by semenov_nick · CC0 1.0 · Full duration from Freesound HQ MP3 preview. Source sample peak -3.473 dBFS. Linked gain -1.011 dB and 40 ms linear edge fades. MP3 encoded with libmp3lame -q:a 0.
+
+### 60 · [2003 Subaru Impreza • launch limiter](audio/revs/impreza-limiter.mp3) · 10.00 s
+
+Bass-heavy surge into rapid limiter pulses, then a return to idle. Selected after startup and microphone handling.
+
+[subaru impreza start up-idle-launch limiter.wav](https://freesound.org/people/t33kno/sounds/369797/) by t33kno · CC0 1.0 · 18.8–28.8 s from Freesound HQ MP3 preview. Source sample peak -0.903 dBFS. Linked gain -3.429 dB and 40 ms linear edge fades. MP3 encoded with libmp3lame -q:a 0.
+
 ## Verification and release
 
 [Catalog](catalog.json) lists exact preview URLs, source SHA-256, edit decisions, rates, channels, sample peaks and file paths. Listening review used mono playback for character and timing. Full previews retain their channel layout. No automatic looping is applied. All MP3s decoded without sample peaks reaching full scale in the test decoder. Each WAV and FLAC pair decoded to identical samples. These checks do not rule out distortion in the original capture.
-

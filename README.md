@@ -1,7 +1,7 @@
 <div align="center">
   <img src="logo.svg" alt="Tachometer with a sound wave" width="108" height="108">
   <h1>Car Engine Sound Library</h1>
-  <p>45 tracks for racing games, driving simulators and interactive audio.<br>WAV · FLAC · MP3 &nbsp; / &nbsp; Commercial use allowed</p>
+  <p>55 distinct sounds and five alternate edits for racing games, driving simulators and interactive audio.<br>WAV · FLAC · MP3 &nbsp; / &nbsp; Commercial use allowed</p>
   <p><strong><a href="https://theworker02.github.io/car-engine-sound-library/">Listen and download individual sounds</a></strong> &nbsp; · &nbsp; <strong><a href="https://github.com/theworker02/car-engine-sound-library/releases/latest/download/starter-wav.zip">Download six starter WAVs</a></strong></p>
 </div>
 
@@ -11,11 +11,12 @@ No account, Git installation or audio plug-in required. Extract the ZIP and impo
 
 | Pack | Contents | Download |
 | --- | --- | ---: |
+| **New in 1.1** | [Listen to the 15 additions](https://theworker02.github.io/car-engine-sound-library/#new) · Corvette blips, turbo pulls, K20A exhaust and more | [WAV · 30 MB](https://github.com/theworker02/car-engine-sound-library/releases/latest/download/new-wav.zip) |
 | **Game starter** | Cammed V8 startup, idle and rev, plus a failed start, tire skid and electric motor | [WAV · 9 MB](https://github.com/theworker02/car-engine-sound-library/releases/latest/download/starter-wav.zip) |
-| **WAV** | All 45 tracks as uncompressed PCM for editing and importing | [173 MB](https://github.com/theworker02/car-engine-sound-library/releases/latest/download/wav.zip) |
-| **FLAC** | All 45 tracks with the same samples as the WAVs, compressed losslessly | [106 MB](https://github.com/theworker02/car-engine-sound-library/releases/latest/download/flac.zip) |
-| **MP3** | All 45 tracks for quick listening and prototypes | [17 MB](https://github.com/theworker02/car-engine-sound-library/releases/latest/download/mp3.zip) |
-| **Complete library** | All 135 audio files, offline player, catalog, credits and checksums | [296 MB](https://github.com/theworker02/car-engine-sound-library/releases/latest/download/car-engine-sounds.zip) |
+| **WAV** | All 60 tracks as uncompressed PCM for editing and importing | [203 MB](https://github.com/theworker02/car-engine-sound-library/releases/latest/download/wav.zip) |
+| **FLAC** | All 60 tracks with the same samples as the WAVs, compressed losslessly | [125 MB](https://github.com/theworker02/car-engine-sound-library/releases/latest/download/flac.zip) |
+| **MP3** | All 60 tracks for quick listening and prototypes | [21 MB](https://github.com/theworker02/car-engine-sound-library/releases/latest/download/mp3.zip) |
+| **Complete library** | All 180 audio files, offline player, catalog, credits and checksums | [349 MB](https://github.com/theworker02/car-engine-sound-library/releases/latest/download/car-engine-sounds.zip) |
 
 For one sound, open the [player](https://theworker02.github.io/car-engine-sound-library/), filter by category or license, and choose **WAV**, **FLAC** or **MP3** under the playback controls. For offline use, extract the complete library and open `index.html` in a browser.
 
@@ -32,7 +33,7 @@ Start with the three Cammed V8 clips. They share a source recording, so the engi
 | Wheel slip | [Tire screech](https://theworker02.github.io/car-engine-sound-library/#skid-01) | Scale volume with slip and fade out when traction returns. |
 | Electric drive | [Motor whine](https://theworker02.github.io/car-engine-sound-library/#motor-whine) | Follow the recorded rise and coast-down for a scripted acceleration. |
 
-For repeated blips, try the [Renault 19](https://theworker02.github.io/car-engine-sound-library/#renault-19). For a heavier exhaust, try the [WRX](https://theworker02.github.io/car-engine-sound-library/#wrx) or [Ford 460](https://theworker02.github.io/car-engine-sound-library/#ford-460). The collection includes 40 distinct selections and five alternate edits. No seamless loop points or calibrated RPM layers are supplied.
+For repeated blips, try the [Renault 19](https://theworker02.github.io/car-engine-sound-library/#renault-19). For a heavier exhaust, try the [WRX](https://theworker02.github.io/car-engine-sound-library/#wrx) or [Ford 460](https://theworker02.github.io/car-engine-sound-library/#ford-460). The collection includes 55 distinct selections and five alternate edits. No seamless loop points or calibrated RPM layers are supplied.
 
 ## Import into a game
 
@@ -46,7 +47,7 @@ Both licenses allow commercial games. Check the label next to each sound in the 
 
 | Material | License | What to include in your game |
 | --- | --- | --- |
-| 35 tracks from third-party recordings | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | No attribution required. Optional credits are in the catalog. |
+| 50 tracks from third-party recordings | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | No attribution required. Optional credits are in the catalog. |
 | Cammed V8, seven Vital performances, player, logo and documentation | [MIT](LICENSE) | Include the copyright and permission notice. Copy `LICENSE` into your game’s third-party notices. |
 
 Vehicle names identify recordings or describe sound designs. They do not imply manufacturer endorsement.
