@@ -9,7 +9,8 @@ for item in entries:
     listed.update(item['files'].values())
 actual = {p.relative_to(root).as_posix() for p in root.rglob('*')
           if p.is_file() and '.git' not in p.parts}
-if actual != listed | {'index.html','catalog.json','README.md','LICENSE','verify.py','.gitignore','.gitattributes','SHA256SUMS'}:
+actual -= {'.gitignore', '.gitattributes', '.nojekyll'}
+if actual != listed | {'index.html','catalog.json','README.md','LICENSE','verify.py','SHA256SUMS','logo.svg','CREDITS.md'}:
     raise SystemExit('Unexpected or missing files. Review before release.')
 checked = set()
 for line in (root / 'SHA256SUMS').read_text().splitlines():

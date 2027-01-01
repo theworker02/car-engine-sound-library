@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="Car Engine Sound Library">
+<rect width="160" height="160" rx="38" fill="#11191e"/>
+<g fill="none" stroke-width="10">
+<path d="M22 91A58 58 0 0 1 105 39" stroke="#e8eee8"/>
+<path d="M112 43A58 58 0 0 1 138 91" stroke="#ff7045"/>
+</g>
+<path d="M79 44v10M55 51l5 9M37 68l9 5M122 68l-9 5" stroke="#e8eee8" stroke-width="5"/>
+<path fill="#c1f768" d="M75 88l45-42-34 51z"/>
+<circle cx="80" cy="92" r="10" fill="#c1f768"/>
+<path d="M30 119h16l6-10 9 20 10-16 9 25 11-32 9 21 7-13 5 5h18" fill="none" stroke="#c1f768" stroke-linejoin="round" stroke-width="6"/>
+</svg>
